@@ -1,0 +1,46 @@
+{
+  "nome_paciente": "Fernanda_Rodrigues_Pereira",
+  "nota": "Paciente Fernanda Rodrigues Pereira apresenta histórico de artrodese lombar realizada em 2012, seguida por três infiltrações na região lombar entre 2012 e 2013 devido à dor persistente. Em 2020, foi submetida a infiltração cervical para manejo de dor intensa na região dorsal e cervical. Recentemente, em 10 de março de 2026, após realização de ressonância magnética, foi indicada cirurgia para artrodese cervical devido à presença de duas hérnias cervicais com compressão medular. O quadro clínico atual requer acompanhamento fisioterapêutico focado no controle da dor e manutenção da mobilidade, com atenção especial às recomendações cirúrgicas futuras.",
+  "acontecimentos": [
+    {
+      "name": "Artrodese lombar",
+      "categoria": "SURGERY",
+      "descricao": "Paciente realizou artrodese lombar em 2012.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2012
+    },
+    {
+      "name": "Infiltrações lombares",
+      "categoria": "THERAPY",
+      "descricao": "Paciente realizou três infiltrações na região lombar entre 2012 e 2013 devido à dor persistente.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2012
+    },
+    {
+      "name": "Infiltração cervical para dor intensa",
+      "categoria": "THERAPY",
+      "descricao": "Em 2020, paciente foi submetida a infiltração cervical para manejo de dor intensa na região dorsal e cervical.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2020
+    },
+    {
+      "name": "Indicação de artrodese cervical",
+      "categoria": "SURGICAL_RECOMMENDATION",
+      "descricao": "Em 10 de março de 2026, após ressonância magnética, foi indicada cirurgia para artrodese cervical devido a duas hérnias cervicais com compressão medular.",
+      "dia": 10,
+      "mes": 3,
+      "ano": 2026
+    },
+    {
+      "name": "Acompanhamento fisioterapêutico atual",
+      "categoria": "PHYSIOTHERAPY_SESSION",
+      "descricao": "Quadro clínico atual requer fisioterapia para controle da dor e manutenção da mobilidade, com atenção às recomendações cirúrgicas futuras.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "nome_paciente": "Fernanda_Rodrigues_Pereira",
+  "nota": "Paciente Fernanda Rodrigues Pereira apresenta histórico de artrodese lombar realizada em 2012, seguida por três infiltrações na região lombar entre 2012 e 2013 devido à dor persistente. Em 2020, foi submetida a infiltração cervical para manejo de dor intensa na região dorsal e cervical. Recentemente, em 10 de março de 2026, após realização de ressonância magnética, foi indicada cirurgia para artrodese cervical devido à presença de duas hérnias cervicais com compressão medular. O quadro clínico atual requer acompanhamento fisioterapêutico focado no controle da dor e manutenção da mobilidade, com atenção especial às recomendações cirúrgicas futuras.",
+  "acontecimentos": [
+    {
+      "name": "Artrodese lombar",
+      "categoria": "SURGERY",
+      "descricao": "Cirurgia de artrodese lombar realizada.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2012
+    },
+    {
+      "name": "Infiltrações lombar",
+      "categoria": "SURGERY",
+      "descricao": "Três infiltrações entre 2012 e 2013 devido à dor lombar.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2013
+    },
+    {
+      "name": "Infiltração cervical",
+      "categoria": "SURGERY",
+      "descricao": "Infiltração cervical por dor intensa em região dorsal e cervical.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2020
+    },
+    {
+      "name": "Possível artrodese cervical",
+      "categoria": "SURGICAL_RECOMMENDATION",
+      "descricao": "Indicação cirúrgica após ressonância: duas hérnias cervicais com compressão medular.",
+      "dia": 10,
+      "mes": 3,
+      "ano": 2026
+    }
+  ]
+}

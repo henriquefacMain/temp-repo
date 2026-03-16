@@ -1,0 +1,46 @@
+{
+  "nome_paciente": "Fernanda_Rodrigues_Pereira",
+  "nota": "Paciente Fernanda Rodrigues Pereira apresenta histórico de diabetes e hipertensão arterial, condições que vêm sendo monitoradas regularmente. Em 2017, foi submetida à procedimento de implantação de stent, sem intercorrências recentes relacionadas. Durante a consulta de hoje, foram revisadas as orientações para controle das comorbidades e reforçada a importância da adesão ao tratamento medicamentoso e às mudanças no estilo de vida. A paciente encontra-se estável, sem queixas novas, e seguirá acompanhamento fisioterapêutico conforme plano terapêutico estabelecido.",
+  "acontecimentos": [
+    {
+      "name": "Diabetes",
+      "categoria": "DIABETES",
+      "descricao": "Paciente apresenta histórico de diabetes, condição monitorada regularmente.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Hipertensão arterial",
+      "categoria": "SYSTEMIC_ARTERIAL_HYPERTENSION",
+      "descricao": "Paciente apresenta histórico de hipertensão arterial, condição monitorada regularmente.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Implantação de stent",
+      "categoria": "SURGERY",
+      "descricao": "Em 2017, paciente foi submetida a procedimento de implantação de stent, sem intercorrências recentes.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2017
+    },
+    {
+      "name": "Consulta fisioterapêutica",
+      "categoria": "CLINICAL_APPOINTMENT",
+      "descricao": "Consulta realizada para revisão das orientações sobre controle das comorbidades e reforço da adesão ao tratamento.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Acompanhamento fisioterapêutico",
+      "categoria": "PHYSIOTHERAPY_SESSION",
+      "descricao": "Paciente seguirá acompanhamento fisioterapêutico conforme plano terapêutico estabelecido.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    }
+  ]
+}

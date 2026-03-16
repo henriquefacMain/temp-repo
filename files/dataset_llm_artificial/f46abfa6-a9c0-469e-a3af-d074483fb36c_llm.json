@@ -1,0 +1,46 @@
+{
+  "nome_paciente": "Carlos_Almeida_Souza",
+  "nota": "Paciente Carlos Almeida Souza apresenta histórico de artrodese lombar realizada em 2012 devido a quadro de dor lombar crônica. Entre 2012 e 2013, foram realizadas três infiltrações na região lombar para manejo da dor, com alívio parcial dos sintomas. Em 2020, o paciente recebeu infiltração cervical em decorrência de dor intensa na região dorsal e cervical. Recentemente, após realização de ressonância magnética em 10/03/2026, foi identificada a presença de duas hérnias cervicais com compressão medular, havendo indicação cirúrgica para possível artrodese cervical. O paciente está sendo acompanhado para definição do plano terapêutico mais adequado.",
+  "acontecimentos": [
+    {
+      "name": "Artrodese lombar",
+      "categoria": "SURGERY",
+      "descricao": "Paciente realizou artrodese lombar em 2012 devido a dor lombar crônica.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2012
+    },
+    {
+      "name": "Infiltrações lombares",
+      "categoria": "THERAPY",
+      "descricao": "Entre 2012 e 2013, foram feitas três infiltrações na região lombar para manejo da dor, com alívio parcial.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2012
+    },
+    {
+      "name": "Infiltração cervical",
+      "categoria": "THERAPY",
+      "descricao": "Em 2020, o paciente recebeu infiltração cervical devido a dor intensa na região dorsal e cervical.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2020
+    },
+    {
+      "name": "Hérnias cervicais com compressão medular",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Ressonância magnética em 10/03/2026 identificou duas hérnias cervicais com compressão medular.",
+      "dia": 10,
+      "mes": 3,
+      "ano": 2026
+    },
+    {
+      "name": "Indicação cirúrgica para artrodese cervical",
+      "categoria": "SURGICAL_RECOMMENDATION",
+      "descricao": "Foi indicada cirurgia para possível artrodese cervical devido às hérnias cervicais com compressão medular.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    }
+  ]
+}

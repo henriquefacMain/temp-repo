@@ -1,0 +1,22 @@
+{
+  "nome_paciente": "Tulio_Madson_Arruda_Coelho",
+  "nota": "\nPaciente reportou via whatsapp corporativo que já realizou o procedimento de infiltração há 2 semanas atrás e que já está em acompanhamento fisioterapêutico presencial com 2 sessões já realizadas.\n",
+  "acontecimentos": [
+    {
+      "name": "Procedimento de infiltração",
+      "categoria": "THERAPY",
+      "descricao": "Paciente realizou procedimento de infiltração há 2 semanas.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Acompanhamento fisioterapêutico presencial",
+      "categoria": "PHYSIOTHERAPY_SESSION",
+      "descricao": "Paciente está em acompanhamento fisioterapêutico presencial com 2 sessões já realizadas.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    }
+  ]
+}

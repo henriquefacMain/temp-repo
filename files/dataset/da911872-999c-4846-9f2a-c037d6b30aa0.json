@@ -1,0 +1,22 @@
+{
+    "nome_paciente": "Tulio_Madson_Arruda_Coelho",
+    "nota": "Ressonância Magnética – Coluna Lombar (15/01/2026)\n\nRessonância magnética da coluna lombar evidenciou:\n\n    Retificação da lordose lombar.\n    Corpos vertebrais com altura e alinhamento preservados, apresentando osteófitos marginais anterolaterais em múltiplos níveis.\n    Presença de nódulos de Schmorl nos platôs inferiores de L3 e L4.\n    Alteração de sinal nos platôs vertebrais de L4-L5, caracterizada por edema/lipossubstituição (Modic I/II).\n    Discopatia por desidratação em múltiplos níveis.\n    Abaulamento discal difuso mínimo em L3-L4, com leve impressão sobre o saco dural.\n    Abaulamento discal difuso leve em L4-L5, determinando impressão sobre a face ventral do saco dural e redução da amplitude dos forames de conjugação, principalmente à direita.\n    Abaulamento discal difuso leve em L5-S1, com pequeno componente protruso posterocentral, associado à fissura do anel fibroso no bordo posterocentral/subarticular esquerdo, determinando leve impressão sobre o saco dural.\n    Osteoartrose das articulações interapofisárias em múltiplos níveis.\n    Cone medular em topografia habitual, com morfologia e sinal preservados.",
+    "acontecimentos": [
+        {
+            "name": "Infiltração e Denervação lombar",
+            "categoria": "SURGICAL_RECOMMENDATION",
+            "descricao": "",
+            "dia": 2,
+            "mes": 3,
+            "ano": 2026
+        },
+        {
+            "name": "RM Lombar",
+            "categoria": "EXAM",
+            "descricao": "",
+            "dia": 2,
+            "mes": 3,
+            "ano": 2026
+        }
+    ]
+}

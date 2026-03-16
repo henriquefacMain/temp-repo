@@ -1,0 +1,14 @@
+{
+    "nome_paciente": "Tulio_Madson_Arruda_Coelho",
+    "nota": "\nPaciente reportou via whatsapp corporativo que já realizou o procedimento de infiltração há 2 semanas atrás e que já está em acompanhamento fisioterapêutico presencial com 2 sessões já realizadas.\n",
+    "acontecimentos": [
+        {
+            "name": "Realizada infiltração lombar ",
+            "categoria": "SURGERY",
+            "descricao": "",
+            "dia": -1,
+            "mes": 2,
+            "ano": 2026
+        }
+    ]
+}

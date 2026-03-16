@@ -1,0 +1,30 @@
+{
+  "nome_paciente": "Maria_Silva_Santos",
+  "nota": "Paciente Maria Silva Santos compareceu para acompanhamento após infiltrações realizadas recentemente. No dia 4 de março de 2026, foi realizada infiltração no ombro direito, procedimento que a paciente tolerou bem. Dois dias depois, em 6 de março de 2026, foi realizada infiltração no joelho esquerdo, com recomendação expressa de repouso para otimizar a recuperação. Atualmente, a paciente apresenta quadro de tendinite no punho esquerdo, para o qual foi indicado procedimento cirúrgico, aguardando autorização para aquisição dos materiais necessários, conforme avaliação do dia 10 de março de 2026. A conduta seguirá conforme evolução e liberação do procedimento.",
+  "acontecimentos": [
+    {
+      "name": "Infiltração ombro direito",
+      "categoria": "SURGERY",
+      "descricao": "Infiltração no ombro direito.",
+      "dia": 4,
+      "mes": 3,
+      "ano": 2026
+    },
+    {
+      "name": "Infiltração joelho esquerdo",
+      "categoria": "SURGERY",
+      "descricao": "Infiltração no joelho esquerdo com recomendação de repouso.",
+      "dia": 6,
+      "mes": 3,
+      "ano": 2026
+    },
+    {
+      "name": "Tendinite punho esquerdo",
+      "categoria": "SURGICAL_RECOMMENDATION",
+      "descricao": "Procedimento de tendinite no punho esquerdo aguardando autorização de materiais.",
+      "dia": 10,
+      "mes": 3,
+      "ano": 2026
+    }
+  ]
+}

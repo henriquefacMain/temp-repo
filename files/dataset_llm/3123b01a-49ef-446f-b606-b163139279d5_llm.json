@@ -1,0 +1,54 @@
+{
+  "nome_paciente": "Zenilda_Cristina_Rodrigues_Dos_Santos",
+  "nota": "\nPCT TRATAMENTO BLOQUEADO; EVA: - \n\nRELATA:\n\nREALIZOU DUAS INFILTRAÇÕES (OMBRO DIREITO E JOELHO ESQUERDO) NOS DIAS 04/03 E 06/03, RESPECTIVAMENTE, COM RECOMENDAÇÃO DE REPOUSO ABSOLUTO.\n\nNA SEXTA-FEIRA, O JOELHO DESINCHOU, MAS JÁ NO DOMINGO VOLTOU A FICAR EDEMACIADO (INCHADO) E DOLORIDO.\n\nRELATA QUE O PLANO DE SAÚDE JÁ AUTORIZOU A INTERNAÇÃO, MAS AINDA NÃO AUTORIZOU OS MATERIAIS CIRÚRGICOS PARA O PROCEDIMENTO DA TENDINITE NO PUNHO ESQUERDO.\n\nMEDICAMENTOS: PROFLAM 100MG (APENAS SE APARECER DOR).\n",
+  "acontecimentos": [
+    {
+      "name": "Infiltração no ombro direito",
+      "categoria": "THERAPY",
+      "descricao": "Paciente realizou infiltração no ombro direito no dia 04/03, com recomendação de repouso absoluto.",
+      "dia": 4,
+      "mes": 3,
+      "ano": -1
+    },
+    {
+      "name": "Infiltração no joelho esquerdo",
+      "categoria": "THERAPY",
+      "descricao": "Paciente realizou infiltração no joelho esquerdo no dia 06/03, com recomendação de repouso absoluto.",
+      "dia": 6,
+      "mes": 3,
+      "ano": -1
+    },
+    {
+      "name": "Edema e dor no joelho esquerdo",
+      "categoria": "SYMPTOM",
+      "descricao": "Após desinchar na sexta-feira, o joelho esquerdo voltou a ficar edemaciado e dolorido no domingo.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Autorização para internação",
+      "categoria": "HOSPITALIZATION",
+      "descricao": "Plano de saúde autorizou internação para procedimento relacionado à tendinite no punho esquerdo.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Aguardando autorização para materiais cirúrgicos",
+      "categoria": "SURGICAL_RECOMMENDATION",
+      "descricao": "Plano de saúde ainda não autorizou os materiais cirúrgicos para o procedimento da tendinite no punho esquerdo.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Uso de Proflam 100mg para dor",
+      "categoria": "THERAPY",
+      "descricao": "Paciente faz uso de Proflam 100mg apenas se aparecer dor.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    }
+  ]
+}

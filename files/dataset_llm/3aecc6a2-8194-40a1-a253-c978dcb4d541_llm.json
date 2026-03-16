@@ -1,0 +1,30 @@
+{
+  "nome_paciente": "Sabina_Joyce_Dos_Santos_Barros_Lima",
+  "nota": "\nPCT: desengajado (<3x semana); EVA 7: (informado no painel.\n\nRELATA\n\n Relata motivação variável.\n\n Mantém prática de atividade física irregular (liberadas: hidroginástica, pilates, bicicleta ergométrica e natação; musculação suspensa por orientação médica).\n\n Refere piora de dor em períodos de crise, com maior acometimento em joelho.\n",
+  "acontecimentos": [
+    {
+      "name": "dor_em_crise_no_joelho",
+      "categoria": "PAIN_INCREASE",
+      "descricao": "Paciente relata piora da dor em períodos de crise, com maior acometimento no joelho.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "atividade_fisica_irregular",
+      "categoria": "PHYSICAL_ACTIVITY_ENGAGEMENT",
+      "descricao": "Paciente mantém prática de atividade física irregular, com liberação para hidroginástica, pilates, bicicleta ergométrica e natação; musculação suspensa por orientação médica.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "motivacao_variavel",
+      "categoria": "OTHER",
+      "descricao": "Paciente relata motivação variável para a prática de atividades.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    }
+  ]
+}

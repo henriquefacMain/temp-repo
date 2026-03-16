@@ -1,0 +1,46 @@
+{
+  "nome_paciente": "Carlos_Almeida_Souza",
+  "nota": "Paciente Carlos Almeida Souza apresenta comorbidades de diabetes e hipertensão arterial, ambas em acompanhamento regular. Relata histórico de colocação de stent em 2017, sem intercorrências recentes. Durante a consulta, foram reforçadas orientações sobre controle glicêmico e pressão arterial, além da importância da atividade física para manutenção da saúde cardiovascular. A conduta inclui continuidade do tratamento atual e monitoramento periódico.",
+  "acontecimentos": [
+    {
+      "name": "Diabetes",
+      "categoria": "DIABETES",
+      "descricao": "Paciente apresenta comorbidade de diabetes em acompanhamento regular.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Hipertensão arterial",
+      "categoria": "SYSTEMIC_ARTERIAL_HYPERTENSION",
+      "descricao": "Paciente apresenta comorbidade de hipertensão arterial em acompanhamento regular.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Colocação de stent",
+      "categoria": "CARDIOVASCULAR",
+      "descricao": "Paciente tem histórico de colocação de stent em 2017, sem intercorrências recentes.",
+      "dia": -1,
+      "mes": -1,
+      "ano": 2017
+    },
+    {
+      "name": "Orientação sobre controle glicêmico e pressão arterial",
+      "categoria": "CLINICAL_APPOINTMENT",
+      "descricao": "Durante a consulta, foram reforçadas orientações sobre controle glicêmico e pressão arterial.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    },
+    {
+      "name": "Orientação sobre atividade física",
+      "categoria": "PHYSICAL_ACTIVITY_ENGAGEMENT",
+      "descricao": "Foi enfatizada a importância da atividade física para manutenção da saúde cardiovascular.",
+      "dia": -1,
+      "mes": -1,
+      "ano": -1
+    }
+  ]
+}

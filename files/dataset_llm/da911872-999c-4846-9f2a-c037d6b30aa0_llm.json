@@ -1,0 +1,86 @@
+{
+  "nome_paciente": "Tulio_Madson_Arruda_Coelho",
+  "nota": "Ressonância Magnética – Coluna Lombar (15/01/2026)\n\nRessonância magnética da coluna lombar evidenciou:\n\n    Retificação da lordose lombar.\n    Corpos vertebrais com altura e alinhamento preservados, apresentando osteófitos marginais anterolaterais em múltiplos níveis.\n    Presença de nódulos de Schmorl nos platôs inferiores de L3 e L4.\n    Alteração de sinal nos platôs vertebrais de L4-L5, caracterizada por edema/lipossubstituição (Modic I/II).\n    Discopatia por desidratação em múltiplos níveis.\n    Abaulamento discal difuso mínimo em L3-L4, com leve impressão sobre o saco dural.\n    Abaulamento discal difuso leve em L4-L5, determinando impressão sobre a face ventral do saco dural e redução da amplitude dos forames de conjugação, principalmente à direita.\n    Abaulamento discal difuso leve em L5-S1, com pequeno componente protruso posterocentral, associado à fissura do anel fibroso no bordo posterocentral/subarticular esquerdo, determinando leve impressão sobre o saco dural.\n    Osteoartrose das articulações interapofisárias em múltiplos níveis.\n    Cone medular em topografia habitual, com morfologia e sinal preservados.",
+  "acontecimentos": [
+    {
+      "name": "Retificação da lordose lombar",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Ressonância magnética evidenciou retificação da curvatura normal da lordose lombar.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    },
+    {
+      "name": "Osteófitos marginais anterolaterais",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Presença de osteófitos marginais anterolaterais em múltiplos níveis dos corpos vertebrais lombares.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    },
+    {
+      "name": "Nódulos de Schmorl em L3 e L4",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Identificados nódulos de Schmorl nos platôs inferiores das vértebras L3 e L4.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    },
+    {
+      "name": "Edema/lipossubstituição nos platôs vertebrais L4-L5",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Alteração de sinal caracterizada por edema/lipossubstituição (Modic I/II) nos platôs vertebrais de L4-L5.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    },
+    {
+      "name": "Discopatia por desidratação em múltiplos níveis",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Desidratação discal observada em múltiplos níveis da coluna lombar.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    },
+    {
+      "name": "Abaulamento discal em L3-L4",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Abaulamento discal difuso mínimo em L3-L4 com leve impressão sobre o saco dural.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    },
+    {
+      "name": "Abaulamento discal em L4-L5 com redução dos forames de conjugação",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Abaulamento discal difuso leve em L4-L5, causando impressão sobre a face ventral do saco dural e redução da amplitude dos forames de conjugação, principalmente à direita.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    },
+    {
+      "name": "Abaulamento discal e fissura do anel fibroso em L5-S1",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Abaulamento discal difuso leve em L5-S1 com pequeno componente protruso posterocentral e fissura do anel fibroso no bordo posterocentral/subarticular esquerdo, causando leve impressão sobre o saco dural.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    },
+    {
+      "name": "Osteoartrose das articulações interapofisárias",
+      "categoria": "MUSCULOSKELETAL_DISEASE",
+      "descricao": "Osteoartrose presente em múltiplos níveis das articulações interapofisárias da coluna lombar.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    },
+    {
+      "name": "Cone medular com morfologia e sinal preservados",
+      "categoria": "EXAM",
+      "descricao": "Cone medular localizado em topografia habitual, apresentando morfologia e sinal preservados.",
+      "dia": 15,
+      "mes": 1,
+      "ano": 2026
+    }
+  ]
+}

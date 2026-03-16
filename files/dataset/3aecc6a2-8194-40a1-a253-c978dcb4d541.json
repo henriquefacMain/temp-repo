@@ -1,0 +1,14 @@
+{
+    "nome_paciente": "Sabina_Joyce_Dos_Santos_Barros_Lima",
+    "nota": "\nPCT: desengajado (<3x semana); EVA 7: (informado no painel.\n\nRELATA\n\n Relata motivação variável.\n\n Mantém prática de atividade física irregular (liberadas: hidroginástica, pilates, bicicleta ergométrica e natação; musculação suspensa por orientação médica).\n\n Refere piora de dor em períodos de crise, com maior acometimento em joelho.\n",
+    "acontecimentos": [
+        {
+            "name": "Artrite Reumatoide",
+            "categoria": "AGGRAVATION",
+            "descricao": "",
+            "dia": 9,
+            "mes": 3,
+            "ano": 2026
+        }
+    ]
+}

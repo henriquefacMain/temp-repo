@@ -1,0 +1,22 @@
+{
+  "nome_paciente": "Carlos_Almeida_Souza",
+  "nota": "Paciente Carlos Almeida Souza compareceu para acompanhamento após procedimento de infiltração lombar realizado em fevereiro de 2026. Desde então, foram realizadas duas sessões presenciais de fisioterapia no mês de março de 2026, com foco na reabilitação da região lombar. O paciente relata melhora progressiva da dor e aumento da mobilidade. A conduta será manter as sessões fisioterapêuticas e reavaliar evolução em próxima consulta.",
+  "acontecimentos": [
+    {
+      "name": "Infiltração lombar realizada",
+      "categoria": "SURGERY",
+      "descricao": "Procedimento de infiltração já realizado.",
+      "dia": -1,
+      "mes": 2,
+      "ano": 2026
+    },
+    {
+      "name": "Sessões de fisioterapia",
+      "categoria": "PHYSIOTHERAPY_SESSION",
+      "descricao": "Duas sessões de fisioterapia presencial já realizadas.",
+      "dia": -1,
+      "mes": 3,
+      "ano": 2026
+    }
+  ]
+}

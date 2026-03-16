@@ -1,0 +1,30 @@
+{
+    "nome_paciente": "Andre_Pinheiro_De_Oliveira",
+    "nota": "\nPACIENTE NÃO ATIVO FISICAMENTE; EVA 2\n\nRELATA: \n\nREALIZAÇÃO DE STENT EM 2017; \n\nHIPERTENSÃO E DIABETES. \n",
+    "acontecimentos": [
+        {
+            "name": "HIPERTENSÃO",
+            "categoria": "COMORBIDITY",
+            "descricao": "",
+            "dia": 7,
+            "mes": 3,
+            "ano": 2026
+        },
+        {
+            "name": "DIABETES",
+            "categoria": "COMORBIDITY",
+            "descricao": "",
+            "dia": 7,
+            "mes": 3,
+            "ano": 2026
+        },
+        {
+            "name": "Stent",
+            "categoria": "NON_ORTHOPEDIC_SURGERY",
+            "descricao": "",
+            "dia": -1,
+            "mes": -1,
+            "ano": 2017
+        }
+    ]
+}

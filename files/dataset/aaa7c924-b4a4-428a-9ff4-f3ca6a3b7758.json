@@ -1,0 +1,38 @@
+{
+    "nome_paciente": "Cleide_Da_Silva",
+    "nota": "\nLigação realizada dia 06 de março / 15h32\n\nQueixa Principal:\n\nPaciente relata dor cervical (EVA 6/10) com irradiação para ombros e membros superiores, associada à perda de força nas mãos, além de dor lombar (EVA 3–4/10) com irradiação para nádegas e coxas bilateralmente.\n\nEvolução:\n\nPaciente Cleide, sexo feminino, apresenta histórico de artrodese lombar realizada em 2012, com necessidade de três infiltrações entre 2012 e 2013 (última em 2013) devido à persistência de dor lombar.\n\nEm 2020, evoluiu com quadro de dor intensa em região dorsal e cervical, sendo submetida a infiltração cervical.\n\nNos últimos meses, refere agravamento da dor cervical, com irradiação para membros superiores, perda de força nas mãos e episódios de queda de objetos, além de cefaleia, tontura e formigamento bilateral nos braços. Relata também dificuldade para manter os braços elevados por períodos prolongados.\n\nApresenta dor lombar com irradiação para nádegas e coxas bilateralmente, sem relato de parestesia em membros inferiores. Refere ainda histórico de fratura de cóccix em 2023 após queda, tratada de forma conservadora.\n\nPaciente realizou ressonância magnética recentemente e passou por consulta com neurocirurgião, que identificou duas hérnias cervicais com compressão medular, com indicação cirúrgica (possível artrodese cervical). Segundo relato da paciente, trata-se de procedimento com colocação de pinos, semelhante ao realizado na coluna lombar. O exame também evidenciou sinais de sobrecarga lombar, com diagnóstico de doença mecânica da coluna, segundo relato.\n\nFaz uso regular das seguintes medicações: Pregabalina 150 mg (à noite), Imense 150 mg e Levóide 50 mg. Nega outras comorbidades.\n\nAtualmente não pratica atividade física, referindo falta de tempo, porém relata que a musculação anteriormente contribuía para melhor controle da dor.\n\nConduta e orientações:\n\nRealizada avaliação fisioterapêutica inicial por ligação.\n\nPaciente foi orientada sobre a importância de realizar variações posturais a cada 1h30, associadas a alongamentos leves para região cervical e lombar, com objetivo de reduzir sobrecarga mecânica na coluna.\n\nDisponibilizado protocolo inicial de exercícios para a região cervical no aplicativo Straloo, com recomendação mínima de três vezes por semana, respeitando a tolerância aos sintomas.\n\nSolicitado envio dos laudos dos exames de imagem e cópia da carteirinha do convênio Vivest, para análise complementar pela equipe.\n\nOferecida avaliação médica complementar com um dos médicos parceiros, proposta aceita pela paciente. Caso seja presencial, a paciente prefere atendimento no período da manhã, na região de Guarulhos ou Zona Norte de São Paulo, com preferência para quinta ou sexta-feira, dias em que realiza home office.\n\nForam realizadas orientações sobre o uso do aplicativo Straloo, incluindo acesso com login e código de entrada, bem como registro da conclusão dos exercícios, permitindo acompanhamento da evolução clínica.\n\nReforçada a orientação para utilizar o chat do aplicativo para comunicar qualquer piora dos sintomas, surgimento de novas queixas ou dificuldade na execução dos exercícios.\n\nAções planejadas:\n\nReavaliação agendada para sexta-feira (13/03), às 12h.\n\nEncaminhamento para avaliação médica complementar com especialista parceiro, preferencialmente na região de Guarulhos ou Zona Norte de São Paulo, caso o atendimento seja presencial.\n\nMonitoramento da evolução dos sintomas cervicais e lombares.\n\nAcompanhamento da adesão ao protocolo de exercícios pelo aplicativo.\n\nAjuste progressivo do protocolo conforme tolerância e evolução clínica da paciente.\n\nManutenção de acompanhamento contínuo via chat do aplicativo para suporte e orientações adicionais.\n",
+    "acontecimentos": [
+        {
+            "name": "Artrodese Lombar",
+            "categoria": "SURGERY",
+            "descricao": "",
+            "dia": -1,
+            "mes": -1,
+            "ano": 2012
+        },
+        {
+            "name": "Infiltrações - Lombar",
+            "categoria": "SURGERY",
+            "descricao": "Paciente apresenta histórico de três infiltrações entre 2012 e 2013 (última em 2013) devido à persistência de dor lombar.",
+            "dia": -1,
+            "mes": -1,
+            "ano": 2013
+        },
+        {
+            "name": "Infiltração - Cervical",
+            "categoria": "SURGERY",
+            "descricao": "Em 2020, paciente relata que evoluiu com quadro de dor intensa em região dorsal e cervical, sendo submetida a infiltração cervica",
+            "dia": -1,
+            "mes": -1,
+            "ano": 2020
+        },
+        {
+            "name": "Possível Artrodese Cervical",
+            "categoria": "SURGICAL_RECOMMENDATION",
+            "descricao": "Paciente realizou ressonância magnética recentemente e passou por consulta com neurocirurgião, que identificou duas hérnias cervicais com compressão medular, com indicação cirúrgica (possível artrodese cervical). Segundo relato da paciente, trata-se de procedimento com colocação de pinos, semelhante ao realizado na coluna lombar.",
+            "dia": 10,
+            "mes": 3,
+            "ano": 2026
+        }
+    ]
+}

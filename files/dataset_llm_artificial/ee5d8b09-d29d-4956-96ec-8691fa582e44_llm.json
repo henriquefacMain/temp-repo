@@ -1,0 +1,30 @@
+{
+  "nome_paciente": "João_Pedro_Oliveira",
+  "nota": "Paciente João Pedro Oliveira compareceu à consulta em 9 de março de 2026 apresentando piora das dores associadas à artrite reumatoide, com agravamento especialmente no joelho durante períodos de crise. Relatou que a prática de atividade física tem sido irregular, porém foi orientado que pode realizar hidroginástica, pilates e natação como exercícios recomendados para seu quadro. Foi discutida a importância da regularidade nas atividades para controle dos sintomas e melhora da função articular.",
+  "acontecimentos": [
+    {
+      "name": "Piora da dor por artrite reumatoide",
+      "categoria": "AGGRAVATION",
+      "descricao": "Paciente apresentou piora das dores associadas à artrite reumatoide, com agravamento especialmente no joelho durante crises.",
+      "dia": 9,
+      "mes": 3,
+      "ano": 2026
+    },
+    {
+      "name": "Recomendações de atividade física",
+      "categoria": "PHYSICAL_ACTIVITY_ENGAGEMENT",
+      "descricao": "Orientado a realizar hidroginástica, pilates e natação como exercícios recomendados para o quadro de artrite reumatoide.",
+      "dia": 9,
+      "mes": 3,
+      "ano": 2026
+    },
+    {
+      "name": "Consulta de fisioterapia",
+      "categoria": "CLINICAL_APPOINTMENT",
+      "descricao": "Paciente compareceu à consulta de fisioterapia para avaliação e orientação do quadro de artrite reumatoide.",
+      "dia": 9,
+      "mes": 3,
+      "ano": 2026
+    }
+  ]
+}
